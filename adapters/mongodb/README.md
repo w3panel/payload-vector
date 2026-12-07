@@ -2,7 +2,7 @@
 
 [![npm version](https://img.shields.io/npm/v/@payloadcms-vectorize/mongodb.svg)](https://www.npmjs.com/package/@payloadcms-vectorize/mongodb)
 [![npm downloads](https://img.shields.io/npm/dm/@payloadcms-vectorize/mongodb.svg)](https://www.npmjs.com/package/@payloadcms-vectorize/mongodb)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](../../LICENSE)
+[![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](../../LICENSE)
 [![Payload CMS](https://img.shields.io/badge/Payload-3.x-000000.svg)](https://payloadcms.com)
 
 MongoDB adapter for [`payloadcms-vectorize`](https://github.com/techiejd/payloadcms-vectorize). Stores and queries embeddings via MongoDB's `$vectorSearch` aggregation stage. Targets **MongoDB Atlas** and **self-hosted MongoDB Community 8.2+** through a single code path — connection string is the only difference.
@@ -335,4 +335,4 @@ See [CHANGELOG.md](./CHANGELOG.md) for release notes. Releases are managed by [C
 
 ## License
 
-[MIT](../../LICENSE)
+Apache-2.0 ([LICENSE](../../LICENSE), [NOTICE](../../NOTICE)). The original work is MIT ([LICENSE-MIT](../../LICENSE-MIT)).

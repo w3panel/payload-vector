@@ -2,7 +2,7 @@
 
 [![npm version](https://img.shields.io/npm/v/@payloadcms-vectorize/cf.svg)](https://www.npmjs.com/package/@payloadcms-vectorize/cf)
 [![npm downloads](https://img.shields.io/npm/dm/@payloadcms-vectorize/cf.svg)](https://www.npmjs.com/package/@payloadcms-vectorize/cf)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](../../LICENSE)
+[![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](../../LICENSE)
 [![Payload CMS](https://img.shields.io/badge/Payload-3.x-000000.svg)](https://payloadcms.com)
 
 Cloudflare Vectorize adapter for [payloadcms-vectorize](https://github.com/techiejd/payloadcms-vectorize). Stores and queries embeddings in a Cloudflare Vectorize index instead of a Postgres column.
@@ -447,4 +447,4 @@ See [CHANGELOG.md](./CHANGELOG.md) for release notes. Releases are managed by [C
 
 ## License
 
-[MIT](../../LICENSE)
+Apache-2.0 ([LICENSE](../../LICENSE), [NOTICE](../../NOTICE)). The original work is MIT ([LICENSE-MIT](../../LICENSE-MIT)).
