@@ -2,7 +2,7 @@
 
 [![npm version](https://img.shields.io/npm/v/payloadcms-vectorize.svg)](https://www.npmjs.com/package/payloadcms-vectorize)
 [![npm downloads](https://img.shields.io/npm/dm/payloadcms-vectorize.svg)](https://www.npmjs.com/package/payloadcms-vectorize)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](./LICENSE)
 [![Payload CMS](https://img.shields.io/badge/Payload-3.x-000000.svg)](https://payloadcms.com)
 
 A Payload CMS plugin that adds vector search capabilities to your collections. Perfect for building RAG (Retrieval-Augmented Generation) applications and semantic search features.
@@ -1177,4 +1177,4 @@ See [CHANGELOG.md](./CHANGELOG.md) for release history, migration notes, and upg
 
 ## License
 
-[MIT](./LICENSE)
+Apache-2.0 ([LICENSE](./LICENSE), [NOTICE](./NOTICE)). The original work is MIT ([LICENSE-MIT](./LICENSE-MIT)).

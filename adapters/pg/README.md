@@ -2,7 +2,7 @@
 
 [![npm version](https://img.shields.io/npm/v/@payloadcms-vectorize/pg.svg)](https://www.npmjs.com/package/@payloadcms-vectorize/pg)
 [![npm downloads](https://img.shields.io/npm/dm/@payloadcms-vectorize/pg.svg)](https://www.npmjs.com/package/@payloadcms-vectorize/pg)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](#license)
+[![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](#license)
 [![Payload CMS](https://img.shields.io/badge/Payload-3.x-000000.svg)](https://payloadcms.com)
 
 PostgreSQL adapter for [payloadcms-vectorize](https://github.com/techiejd/payloadcms-vectorize). Enables vector search capabilities using PostgreSQL's pgvector extension.
@@ -289,4 +289,4 @@ See [CHANGELOG.md](./CHANGELOG.md) for release notes. Releases are managed by [C
 
 ## License
 
-[MIT](../../LICENSE)
+Apache-2.0 ([LICENSE](../../LICENSE), [NOTICE](../../NOTICE)). The original work is MIT ([LICENSE-MIT](../../LICENSE-MIT)).
